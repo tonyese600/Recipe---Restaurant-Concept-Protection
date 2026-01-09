@@ -143,7 +143,6 @@
 )
 
 ;; Public Functions
-
 ;; Register a new recipe
 (define-public (register-recipe 
     (name (string-ascii 100))
