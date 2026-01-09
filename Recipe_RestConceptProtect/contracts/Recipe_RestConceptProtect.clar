@@ -304,7 +304,6 @@
     (ok license-id)
   )
 )
-
 ;; Verify a recipe (only by authorized verifiers)
 (define-public (verify-recipe (recipe-id uint))
   (let
