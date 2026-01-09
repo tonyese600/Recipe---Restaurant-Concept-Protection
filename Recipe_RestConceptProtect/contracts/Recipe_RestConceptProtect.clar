@@ -426,7 +426,6 @@
     (ok true)
   )
 )
-
 ;; Admin: Resolve dispute
 (define-public (resolve-dispute (dispute-id uint) (resolution (string-ascii 20)))
   (let
