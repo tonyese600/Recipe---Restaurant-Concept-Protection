@@ -191,7 +191,6 @@
     (ok recipe-id)
   )
 )
-
 ;; Register a restaurant concept
 (define-public (register-concept
     (name (string-ascii 100))
