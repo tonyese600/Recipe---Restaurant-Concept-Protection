@@ -39,7 +39,6 @@
     license-price: uint
   }
 )
-
 ;; Restaurant Concept Registration
 (define-map concepts
   { concept-id: uint }
