@@ -399,7 +399,6 @@
     (ok true)
   )
 )
-
 ;; Admin: Add verifier
 (define-public (add-verifier (verifier principal))
   (begin
