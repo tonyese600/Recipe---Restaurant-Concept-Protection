@@ -366,7 +366,6 @@
     (ok dispute-id)
   )
 )
-
 ;; Update recipe visibility
 (define-public (update-recipe-visibility (recipe-id uint) (is-public bool))
   (let
