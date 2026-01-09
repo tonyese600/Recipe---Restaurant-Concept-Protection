@@ -96,7 +96,6 @@
   { verifier: principal }
   { is-active: bool }
 )
-
 ;; Dispute tracking
 (define-map disputes
   { dispute-id: uint }
