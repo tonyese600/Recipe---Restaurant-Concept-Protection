@@ -237,7 +237,6 @@
     (ok concept-id)
   )
 )
-
 ;; Purchase license for a recipe
 (define-public (purchase-recipe-license (recipe-id uint) (duration-blocks uint))
   (let
